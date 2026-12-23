@@ -1,387 +1,363 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Team – Therapiezentrum Warburg</title>
-  <meta name="description" content="Team des Therapiezentrums Warburg: Physiotherapie, Ergotherapie, Logopädie und Rezeption.">
-  <style>
-    :root {
-      --blue: #0066cc;
-      --cream: #ffeac7;
-      --orange: #fdd58f;
-      --ink: #1b1b1b;
-      --muted: #444;
-      --line: #e3e3e3;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
-      color: var(--ink);
-      line-height: 1.6;
-      background: #fff;
-    }
-    a { color: var(--blue); }
-    .wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
-    header {
-      background: var(--cream);
-      border-bottom: 4px solid var(--orange);
-    }
-    .header-inner {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 16px;
-      align-items: center;
-      justify-content: space-between;
-      padding: 18px 0 12px;
-    }
-    .logo {
-      font-weight: 700;
-      font-size: 1.25rem;
-      line-height: 1.2;
-      color: var(--ink);
-      text-decoration: none;
-    }
-    nav {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 4px 14px;
-      font-size: 0.95rem;
-    }
-    nav a { color: var(--ink); text-decoration: none; }
-    nav a:hover, nav a:focus { color: var(--blue); text-decoration: underline; }
-    nav a[aria-current="page"] { font-weight: 700; color: var(--blue); }
-    main { padding: 36px 0 12px; }
-    h1 { font-size: 2rem; margin: 0 0 8px; }
-    h2 {
-      font-size: 1.5rem;
-      margin: 44px 0 16px;
-      padding-bottom: 6px;
-      border-bottom: 3px solid var(--orange);
-    }
-    h2:first-of-type { margin-top: 24px; }
-    .intro { max-width: 70ch; color: var(--muted); }
-    .people { display: grid; gap: 24px; }
-    .person {
-      display: grid;
-      grid-template-columns: 180px 1fr;
-      gap: 24px;
-      padding: 24px;
-      border: 1px solid var(--line);
-      border-radius: 14px;
-      background: #fff;
-    }
-    .person.no-photo { grid-template-columns: 1fr; }
-    .person img {
-      display: block;
-      width: 100%;
-      height: 220px;
-      object-fit: cover;
-      border-radius: 10px;
-      background: #eee;
-    }
-    .person h3 { margin: 0 0 4px; font-size: 1.4rem; line-height: 1.25; }
-    .role { margin: 0 0 10px; color: var(--blue); font-weight: 600; }
-    .person h4 { margin: 18px 0 6px; font-size: 1rem; }
-    .person p { margin: 0 0 10px; }
-    .person ul { margin: 0 0 10px 20px; padding: 0; }
-    .person li { margin: 2px 0; }
-    footer {
-      margin-top: 48px;
-      padding: 30px 0 40px;
-      background: #1b1b1b;
-      color: #f2f2f2;
-      font-size: 0.95rem;
-    }
-    footer a { color: var(--cream); }
-    footer h2 {
-      border: 0;
-      font-size: 1.1rem;
-      margin: 0 0 8px;
-      padding: 0;
-    }
-    footer ul { list-style: none; margin: 0; padding: 0; }
-    footer li { margin: 3px 0; }
-    @media (max-width: 700px) {
-      .person { grid-template-columns: 1fr; }
-      .person img { max-width: 240px; }
-      h1 { font-size: 1.6rem; }
-    }
-  </style>
+ <meta http-equiv="X-UA-Compatible" content="IE=EDGE"/>
+ <meta charset="utf-8"/>
+ <meta name="Generator" content="Xara HTML filter v.9.9.1.0"/>
+ <meta name="XAR Files" content="index_htm_files/xr_files.txt"/>
+ <title>team</title>
+ <meta name="viewport" content="width=device-width, initial-scale=1" />
+ <link rel="stylesheet" href="index_htm_files/xr_fonts.css"/>
+ <script><!--
+ if(navigator.userAgent.indexOf('MSIE')!=-1 || navigator.userAgent.indexOf('Trident')!=-1){ document.write('<link rel="stylesheet" href="index_htm_files/xr_fontsie.css"/>');} 
+ if(navigator.userAgent.indexOf('Android')!=-1){ document.write('<link rel="stylesheet" href="index_htm_files/xr_fontsrep.css"/>');} 
+--></script>
+ <script>document.documentElement.className="xr_bgh6";</script>
+ <link rel="stylesheet" href="index_htm_files/xr_main.css"/>
+ <link rel="stylesheet" href="index_htm_files/custom_styles.css"/>
+ <link rel="stylesheet" href="index_htm_files/xr_text.css"/>
+ <script src="index_htm_files/roe.js"></script>
+ <script src="index_htm_files/replaceMobileFonts.js"></script>
+ <link rel="stylesheet" href="index_htm_files/ani.css"/>
+ <style>
+  #xr_xr {top:0px;}
+ </style>
 </head>
-<body>
-<header>
-  <div class="wrap header-inner">
-    <a class="logo" href="index.htm">Therapiezentrum<br>Warburg</a>
-    <nav aria-label="Hauptnavigation">
-      <a href="index.htm">Home</a>
-      <a href="leitbild.htm">Leitbild</a>
-      <a href="karin.htm">Karin Ehrhardt</a>
-      <a href="christoph.htm">Christoph Hofstetter</a>
-      <a href="team.htm" aria-current="page">Team</a>
-      <a href="aktuelles.htm">Aktuelles</a>
-      <a href="praevention.htm">Prävention</a>
-      <a href="aktuelles-stellenangebote.htm">Stellenangebote</a>
-      <a href="kooperation.htm">Kooperationspartner</a>
-      <a href="fortbildung.htm">Fortbildung</a>
-      <a href="kontakt-anfahrt.htm">Kontakt/Anfahrt</a>
-      <a href="impressum.htm">Impressum</a>
-      <a href="datenschutz.htm">Datenschutz</a>
-      <a href="china2019.htm">Archiv</a>
-    </nav>
-  </div>
-</header>
-
-<main>
-  <div class="wrap">
-    <h1>Team</h1>
-    <p class="intro">
-      Therapiezentrum Warburg bündelt Physiotherapie, Ergotherapie und Logopädie
-      sowie die Rezeption und Verwaltung. Die Beschreibungen unten sind als Text
-      angelegt und können direkt bearbeitet werden.
-    </p>
-
-    <section id="ergotherapie">
-      <h2>Ergotherapie</h2>
-      <div class="people">
-
-        <article class="person">
-          <img src="index_htm_files/14171.jpg" alt="Marion Blömeke">
-          <div>
-            <h3>Marion Blömeke</h3>
-            <p class="role">Ergotherapeutin · tätig seit 2001</p>
-            <p>
-              Staatlich anerkannte Ergotherapeutin seit 1999, Bobath-Therapeutin
-              IBITA anerkannt seit 2002, Entspannungspädagogin seit 2004,
-              Trainerin für das Marburger Konzentrationstraining,
-              Demenz-Fachtherapeutin seit 2015.
-            </p>
-            <h4>Weiterbildungen</h4>
-            <ul>
-              <li>Sensorische Integrationstherapie</li>
-              <li>Elternarbeit in der Pädiatrie</li>
-              <li>Hören, Lauschen, Lernen</li>
-              <li>Aufmerksamkeitsdefizitsyndrome</li>
-              <li>Normale Bewegung</li>
-              <li>Feldenkrais</li>
-              <li>Perfetti</li>
-              <li>Angewandte Neurophysiologie</li>
-              <li>Handtherapie</li>
-            </ul>
-            <h4>Tätigkeitsschwerpunkte</h4>
-            <p>Pädiatrie, Neurologie, Demenz</p>
-          </div>
-        </article>
-
-        <article class="person">
-          <img src="index_htm_files/14172.jpg" alt="Melanie Schneider">
-          <div>
-            <h3>Melanie Schneider</h3>
-            <p class="role">Ergotherapeutin · tätig seit 2008</p>
-            <p>
-              Staatlich anerkannte Ergotherapeutin seit 2005, Therapeutin für
-              Sensorische Integration seit 2006, Trainerin für das
-              Aufmerksamkeitstraining Attentioner seit 2008,
-              Bobath-Therapeutin IBITA anerkannt seit 2009,
-              Trainerin für das Marburger Konzentrationstraining.
-            </p>
-            <h4>Weiterbildungen</h4>
-            <ul>
-              <li>Kognitionstraining</li>
-              <li>Aufmerksamkeitstraining Attentioner</li>
-              <li>Sensorische Integrationstherapie</li>
-              <li>Spiegeltherapie</li>
-              <li>Felix Fit – Bewegte Kinder</li>
-              <li>Handtherapie</li>
-            </ul>
-            <h4>Tätigkeitsschwerpunkte</h4>
-            <p>Pädiatrie, Neurologie</p>
-          </div>
-        </article>
-
-        <article class="person">
-          <img src="index_htm_files/14175.jpg" alt="Sarah Nolte">
-          <div>
-            <h3>Sarah Nolte</h3>
-            <p class="role">Ergotherapeutin · tätig seit 2018</p>
-            <p>
-              Staatlich anerkannte Ergotherapeutin seit 2014,
-              Handtherapeutin der AfH seit 2016.
-            </p>
-            <h4>Weiterbildung</h4>
-            <ul>
-              <li>Hirnleistungstraining</li>
-              <li>Teilnahme an Regionalgruppentreffen der deutschen Arbeitsgemeinschaft für Handtherapie e.V.</li>
-              <li>Schmerzen verstehen</li>
-            </ul>
-            <h4>Tätigkeitsschwerpunkte</h4>
-            <p>Handtherapie, Pädiatrie</p>
-          </div>
-        </article>
-
-        <article class="person">
-          <img src="index_htm_files/14182.jpg" alt="Melisa Hollenstein">
-          <div>
-            <h3>Melisa Hollenstein</h3>
-            <p class="role">Ergotherapeutin · tätig seit 2022</p>
-            <p>Staatlich anerkannte Ergotherapeutin seit 2022.</p>
-            <h4>Tätigkeitsschwerpunkte</h4>
-            <p>Pädiatrie</p>
-          </div>
-        </article>
-
-        <article class="person">
-          <img src="index_htm_files/14483.jpg" alt="Lea Weymann">
-          <div>
-            <h3>Lea Weymann</h3>
-            <p class="role">Ergotherapeutin · seit 2024</p>
-            <p>Staatlich anerkannte Ergotherapeutin seit 2024.</p>
-            <h4>Tätigkeitsschwerpunkte</h4>
-            <p>Pädiatrie, Handtherapie</p>
-          </div>
-        </article>
-
-      </div>
-    </section>
-
-    <section id="physiotherapie">
-      <h2>Physiotherapie</h2>
-      <div class="people">
-
-        <article class="person">
-          <img src="index_htm_files/14179.jpg" alt="Katharina Ludwig">
-          <div>
-            <h3>Katharina Ludwig</h3>
-            <p class="role">Physiotherapeutin · tätig seit 2020</p>
-            <p>Staatlich anerkannte Physiotherapeutin seit 2020.</p>
-            <h4>Weiterbildungen</h4>
-            <ul>
-              <li>Manuelle Lymphdrainage</li>
-            </ul>
-            <h4>Tätigkeitsschwerpunkte</h4>
-            <p>Orthopädie</p>
-            <p>Bobath-Therapeutin IBITA seit 2022</p>
-          </div>
-        </article>
-
-        <article class="person no-photo">
-          <div>
-            <h3>Andrea Stickeln</h3>
-            <p class="role">Physiotherapeutin · tätig seit 2021</p>
-            <p>
-              Staatlich anerkannte Physiotherapeutin seit 2003,
-              Bobath-Therapeutin IBITA seit 2006,
-              Manualtherapeutin – Maitland® Konzept 2006.
-            </p>
-            <h4>Weiterbildungen</h4>
-            <ul>
-              <li>Manuelle Lymphdrainage</li>
-              <li>Kinesio-Tape</li>
-              <li>KG am Gerät</li>
-            </ul>
-            <h4>Tätigkeitsschwerpunkte</h4>
-            <p>Orthopädie, Neurologie</p>
-          </div>
-        </article>
-
-      </div>
-    </section>
-
-    <section id="logopaedie">
-      <h2>Logopädie</h2>
-      <div class="people">
-
-        <article class="person no-photo">
-          <div>
-            <h3>Thomas Böhm</h3>
-            <p class="role">Logopäde · tätig seit 2009</p>
-            <p>
-              Staatlich anerkannter Logopäde seit 2009, Zahntechniker.
-            </p>
-            <h4>Weiterbildungen</h4>
-            <ul>
-              <li>ICF – Internationale Klassifikation der Funktionsfähigkeit, Behinderung und Gesundheit</li>
-              <li>Diagnose u. Therapie ausgeprägter aphasischer Störungen</li>
-              <li>Diagnostik und Behandlung von Dysgrammatismus</li>
-              <li>Sprach- und Schluckstörungen bei Demenzen</li>
-            </ul>
-            <h4>Tätigkeitsschwerpunkte</h4>
-            <p>
-              Sprech- und Sprachstörungen bei Kindern, neurologisch bedingte
-              Sprach- und Sprechstörungen, Schluckstörungen,
-              Myofunktionelle Therapie, Stimmstörungen,
-              Geriatrische Komplexrehabilitation in Kooperation mit dem
-              Helios Klinikum Warburg.
-            </p>
-          </div>
-        </article>
-
-        <article class="person no-photo">
-          <div>
-            <h3>Sina Seibel</h3>
-            <p class="role">Logopädein · tätig seit 2022</p>
-            <p>Staatlich anerkannter Logopäde seit 2012.</p>
-            <h4>Weiterbildungen</h4>
-            <ul>
-              <li>Einführung in die Dysphagietherapie</li>
-              <li>Verbale Entwicklungsdysphagie nach McGinnis</li>
-              <li>Logopädie bei Morbus Parkinson</li>
-              <li>MODAK-Modalitätsaktivierung in der Aphasietherapie</li>
-              <li>Therapeutisches Trachealkanülenmanagement</li>
-              <li>Strukturierte Diagnostik und evidenzbasiertes Vorgehen bei Schluckstörungen</li>
-              <li>Auditive Verarbeitungs- und Wahrnehmungsstörungen im Vorschulalter</li>
-              <li>Sprachtherapie bei Demenz</li>
-              <li>Gewaltfreie Kommunikation</li>
-            </ul>
-            <h4>Tätigkeitsschwerpunkte</h4>
-            <p>
-              Sprech- und Sprachstörungen bei Kindern,
-              Sprech- und Sprachstörungen bei neurologischen und
-              geriatrischen Krankheitsbildern.
-            </p>
-          </div>
-        </article>
-
-      </div>
-    </section>
-
-    <section id="rezeption">
-      <h2>Rezeption und Verwaltung</h2>
-      <div class="people">
-
-        <article class="person no-photo">
-          <div>
-            <h3>Heidi Hampe</h3>
-            <p class="role">Industriekauffrau · tätig seit 2019</p>
-            <p>Rezeption und Verwaltung.</p>
-          </div>
-        </article>
-
-        <article class="person no-photo">
-          <div>
-            <h3>Tanja Burkart</h3>
-            <p class="role">Industriekauffrau · tätig seit 2006</p>
-            <p>Rezeption und Verwaltung.</p>
-          </div>
-        </article>
-
-      </div>
-    </section>
-  </div>
-</main>
-
-<footer>
-  <div class="wrap">
-    <h2>Therapiezentrum Warburg</h2>
-    <ul>
-      <li>Landfurt 61, 34414 Warburg</li>
-      <li>Telefon: 0 56 41 / 74 34 11</li>
-      <li>Telefax: 0 56 41 / 74 34 13</li>
-      <li>E-Mail: <a href="mailto:info@therapiezentrum-warburg.de">info@therapiezentrum-warburg.de</a></li>
-      <li>Mo–Fr 7:00–19:00, Büro 8:00–16:00</li>
-    </ul>
-  </div>
-</footer>
+<body class="xr_bgb6">
+<div class="xr_ap" id="xr_xr" style="width: 960px; height: 5500px; left:50%; margin-left: -480px; text-align: left; top:0px;">
+ <script>var xr_xr=document.getElementById("xr_xr")</script>
+<div id="xr_td" class="xr_td">
+<div class="xr_ap xr_pp">
+ <span class="xr_ar" style="left:0px;top:0px;width:960px;height:5500px; background-color: #FFFFFF;"></span>
+ <span class="xr_ar" style="left:0px;top:165px;width:960px;height:195px; background-color: #FFEAC7;"></span>
+ <img class="xr_rn_ xr_ap" src="index_htm_files/14123.jpg" alt="" title="" style="left:24px;top:23px;width:220px;height:130px;"/>
+ <img class="xr_rn_ xr_rnsp_ xr_ap" src="index_htm_files/14140.png" alt="Gemeinsam  viel bewegen" title="" style="left:386px;top:208px;width:461px;height:91px;"/>
+ <img class="xr_ap" src="index_htm_files/14124.jpg" alt="" title="" style="left:65px;top:170px;width:125px;height:185px;"/>
+ <img class="xr_ap" src="index_htm_files/14125.jpg" alt="" title="" style="left:0px;top:5364px;width:960px;height:136px;"/>
+</div>
+<div id="xr_xrc7" class="xr_ap xr_xri_ xr_xrc" style="width: 960px; height: 5500px; overflow:hidden;">
+<div class="xr_group">
+ <div class="xr_txt Normaler_Text xr_s5" style="position: absolute; left:472px; top:5481px; width:752px; height:10px;">
+  <span class="xr_tc Normaler_Text xr_s5" style="left: -414.17px; top: -16.29px; width: 828px;">34414 Warburg, Landfurt 61, Telefon: 0 56 41 / 74 34 11, Telefax: 0 56 41 / 74 34 13, <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#105;&#110;&#102;&#111;&#64;&#116;&#104;&#101;&#114;&#97;&#112;&#105;&#101;&#122;&#101;&#110;&#116;&#114;&#117;&#109;&#45;&#119;&#97;&#114;&#98;&#117;&#114;&#103;&#46;&#100;&#101;" onclick="return(xr_nn());" onmousemove="xr_mo(this,0)" ><span class="Normaler_Text xr_s5" style="text-decoration:underline;">E Mail</span></a></span>
+ </div>
+</div>
+ <img class="xr_rn_ xr_ap" src="index_htm_files/14171.jpg" alt="Marion Blömeke          Im Therapiezentrum Warburg tätig seit 2001  Staatlich anerkannte Ergotherapeutin seit 1999 •	Bobath-Therapeutin IBITA anerkannt seit 2002 •	Entspannungspädagogin seit 2004 •	Trainerin für das Marburger Konzentrationstraining •	Demenz-Fachtherapeutin seit 2015 									 Weiterbildungen zu folgenden Themen: •	Sensorische Integrationstherapie •	Elternarbeit in der Pädiatrie •	Hören, Lauschen, Lernen •	Aufmerksamkeitsdefizitsyndrome •	Normale Bewegung •	Feldenkrais •	Perfetti •	Angewandte Neurophysiologie •	Handtherapie  Tätigkeitsschwerpunkte: Pädiatrie, Neurologie, Demenz" title="" style="left:286px;top:451px;width:575px;height:375px;"/>
+ <div class="xr_txt Normaler_Text xr_s33" style="position: absolute; left:286px; top:426px; width:258px; height:10px;">
+  <span class="xr_tl Normaler_Text xr_s33" style="top: -21.73px;"><span id="team-Ergo">Team der Ergotherapie</span></span>
+ </div>
+ <a href="#" onclick="return(xr_nn());">
+  <img class="xr_rn_ xr_ap" src="index_htm_files/14172.jpg" alt="Melanie Schneider      Im Therapiezentrum Warburg tätig seit 2008 Staatlich anerkannte Ergotherapeutin seit 2005 •	Therapeutin für Sensorische Integration seit 2006 •	Trainerin für das Aufmerksamkeitstraining Attentioner seit 2008 •	Bobath-Therapeutin IBITA anerkannt seit 2009 •	Trainerin für das Marburger Konzentrationstraining  Weiterbildungen zu folgenden Themen: •	Kognitionstraining •	Aufmerksamkeitstrainig Attentioner •	Sensorische Integrationstherapie •	Spiegeltherapie •	Felix Fit - Bewegte Kinder •	Handtherapie  Tätigkeitsschwerpunkte: Pädiatrie, Neurologie" title="" onmousemove="xr_mo(this,0,event)" style="left:286px;top:848px;width:663px;height:344px;"/>
+ </a>
+ <img class="xr_rn_ xr_ap" src="index_htm_files/14175.jpg" alt="Sarah Nolte                 Im Therapiezentrum Warburg tätig seit 2018   Staatlich anerkannte Ergotherapeutin seit 2014 •	Handtherapeutin der AfH seit 2016   Weiterbildung zu folgenden Themen: •	Hirnleistungstraining •	Teilnahme an Regionalgruppentreffen der deutschen  Arbeitsgemeinschaft für Handtherapie e.V. •	Schmerzen verstehen  Tätigkeitsschwerpunkte: Handtherapie, Pädiatrie" title="" style="left:300px;top:1699px;width:576px;height:219px;"/>
+ <div class="xr_txt Normaler_Text xr_s33" style="position: absolute; left:300px; top:2537px; width:282px; height:10px;">
+  <span class="xr_tl Normaler_Text xr_s33" style="top: -21.73px;"><span id="team-physio"></span>Team der Physiotherapie</span>
+ </div>
+ <div class="xr_txt Normaler_Text xr_s14" style="position: absolute; left:480px; top:2621px; width:372px; height:10px;">
+  <span class="xr_tl Normaler_Text xr_s14" style="top: -14.48px;"><span class="Normaler_Text xr_s11" style="">Staatlich anerkannte Physiotherapeutin seit 2020</span></span>
+  <span class="xr_tl Normaler_Text xr_s11" style="top: 21.26px;">Weiterbildungen zu folgenden Themen: </span>
+  <span class="xr_tl Normaler_Text xr_s6" style="left: 14.17px; top: 39.14px;"><span class="Normaler_Text xr_s20" style="">•</span></span>
+  <span class="xr_tl Normaler_Text xr_s6" style="left: 23.09px; top: 39.14px;"></span>
+  <span class="xr_tl Normaler_Text xr_s6" style="left: 37.79px; top: 39.14px;">Manuelle Lymphdrainage</span>
+  <span class="xr_tl Normaler_Text xr_s14" style="top: 74.88px;"><span class="Normaler_Text xr_s11" style="">Tätigkeitsschwerpunkte:</span><span class="Normaler_Text xr_s6" style=""> </span></span>
+  <span class="xr_tl Normaler_Text xr_s6" style="left: 14.17px; top: 92.76px;"><span class="Normaler_Text xr_s20" style="">•</span></span>
+  <span class="xr_tl Normaler_Text xr_s6" style="left: 23.09px; top: 92.76px;"></span>
+  <span class="xr_tl Normaler_Text xr_s6" style="left: 37.79px; top: 92.76px;">Orthopädie</span>
+  <span class="xr_tl Normaler_Text xr_s9" style="left: 14.17px; top: 110.63px;"><span class="Normaler_Text xr_s20" style="">•</span></span>
+  <span class="xr_tl Normaler_Text xr_s9" style="left: 23.09px; top: 110.63px;"></span>
+  <span class="xr_tl Normaler_Text xr_s9" style="left: 37.79px; top: 110.63px;"><span class="Normaler_Text xr_s6" style="">Bobath-Therapeutin IBITA seit 2022</span><span class="Normaler_Text xr_s6" style=""> </span></span>
+ </div>
+ <div class="xr_txt Normaler_Text xr_s6" style="position: absolute; left:267px; top:2586px; width:509px; height:10px;">
+  <span class="xr_tl Normaler_Text xr_s18" style="left: 37.79px; top: -14.48px;"><span class="Normaler_Text xr_s10" style="">Katharina Ludwig         Im Therapiezentrum Warburg tätig seit 2020</span><span class="Normaler_Text xr_s6" style=""> </span></span>
+ </div>
+ <img class="xr_rn_ xr_ap" src="index_htm_files/14179.jpg" alt="" title="" style="left:301px;top:2609px;width:126px;height:190px;"/>
+ <div class="xr_txt Normaler_Text xr_s34" style="position: absolute; left:628px; top:1776px; width:43px; height:10px;">
+ </div>
+ <img class="xr_rn_ xr_ap" src="index_htm_files/14182.jpg" alt="" title="" style="left:302px;top:2007px;width:126px;height:190px;"/>
+ <div class="xr_txt Normal_text xr_s0" style="position: absolute; left:301px; top:1984px; width:511px; height:10px;">
+  <span class="xr_tl Normal_text xr_s14" style="top: -14.48px;"><span class="Normal_text xr_s10" style="">Melisa Hollenstein     </span><span class="Normal_text xr_s35" style="">    </span><span class="Normal_text xr_s10" style="">Im Therapiezentrum Warburg tätig seit 2022 </span></span>
+  <span class="xr_tl Normal_text xr_s35" style="top: 3.39px;">                                                    </span>
+ </div>
+ <div class="xr_txt Normaler_Text xr_s11" style="position: absolute; left:472px; top:2028px; width:355px; height:10px;">
+  <span class="xr_tl Normaler_Text xr_s11" style="top: -14.48px;">Staatlich anerkannte Ergotherapeutin seit 2022</span>
+ </div>
+ <div class="xr_txt Normaler_Text xr_s9" style="position: absolute; left:472px; top:2066px; width:186px; height:10px;">
+  <span class="xr_tl Normaler_Text xr_s11" style="top: -14.48px;">Tätigkeitsschwerpunkte:</span>
+  <span class="xr_tl Normaler_Text xr_s6" style="top: 3.39px;">Pädiatrie</span>
+ </div>
+ <img class="xr_rn_ xr_ap" src="index_htm_files/14482.jpg" alt="Staatlich anerkannter Logopäde seit 2009 •	Zahntechniker  Weiterbildungen zu folgenden Themen: •	ICF – Internationale Klassifikation der Funktionsfähigkeit,   	Behinderung und Gesundheit  •	Diagnose u. Therapie ausgeprägter aphasischer Störungen •	Diagnostik und Behandlung von Dysgrammatismus •	Sprach- und Schluckstörungen bei Demenzen  Tätigkeitsschwerpunkte:Sprech- und Sprachstörungen bei Kindern, neurologisch  bedingte Sprach-und Sprechstörungen, Schluckstörungen,  Myofunktionelle Therapie, Stimmstörungen, Geriatrische Komplexrehabilitation in Kooperation mit dem Helios Klinikum Warburg   Thomas Böhm              Im Therapiezentrum Warburg tätig seit 2009  Team der Logopädie  Rezeption und Verwaltung Heidi Hampe                 Im Therapiezentrum Warburg tätig seit 2019 Industriekauffrau •	Rezeption und Verwaltung  Tanja Burkart                Im Therapiezentrum Warburg tätig seit 2006  Industriekauffrau •	Rezeption und Verwaltung Andrea Stickeln             Im Therapiezentrum Warburg tätig seit 2021   Staatlich anerkannte Physiotherapeutin seit 2003 •	Bobath Therapeutin IBITA seit 2006 •	Manualtherapeutin - Maitland® Konzept  2006  Weiterbildungen zu folgenden Themen: •	Manuelle Lymphdrainage  •	Kinesio-Tape •	KG am Gerät   Tätigkeitsschwerpunkte: •	Orthopädie, Neurologie Sina Seibel                Im Therapiezentrum Warburg tätig seit 2022 Staatlich anerkannter Logopäde seit 2012  Weiterbildungen zu folgenden Themen: •	Einführung in die Dysphagietherapie •	Verbale Entwicklungsdysphagie nach McGinnis •	Logopädie bei Morbus Parkinson •	MODAK-Modalitätsaktivierung in der Aphasietherapie •	Therapeutisches Trachealkanülenmanagement •	Strukturierte Diagnostik und evidenzbasiertes Vorgehen bei Schluckstörungen  •	Auditive Verarbeitungs- und Wahrnehmungsstörung im Vorschulalter •	Sprachtherapie bei Demenz •	Gewaltfreie Kommunikation  Tätigkeitsschwerpunkte:Sprech- und Sprachstörungen bei Kindern, Sprech- und Sprachstörungen bei neurologischen und geriatrischen Krankheitsbildern" title="" style="left:300px;top:2857px;width:648px;height:1750px;"/>
+ <div class="xr_txt xr_s12" style="position: absolute; left:295px; top:2258px; width:521px; height:10px;">
+  <span class="xr_tl xr_s10" style="top: -14.48px;">Lea Weymann              Im Therapiezentrum Warburg seit 2024</span>
+  <span class="xr_tl xr_s10" style="top: 3.39px;"> </span>
+  <span class="xr_tl xr_s36" style="top: 39.14px;">                                     Staatlich anerkannte Ergotherapeutin seit 2024</span>
+  <span class="xr_tl xr_s12" style="top: 74.88px;"><span class="xr_s36" style="">                                     Tätigkeitsschwerpunkte:</span><span class="xr_s16" style="">werpunkte:</span></span>
+  <span class="xr_tl xr_s10" style="top: 92.76px;">                                     Pädiatrie, Handtherapie</span>
+ </div>
+ <div class="xr_txt Normal_text xr_s10" style="position: absolute; left:-58px; top:2322px; width:87px; height:10px;">
+ </div>
+ <img class="xr_rn_ xr_ap" src="index_htm_files/14483.jpg" alt="" title="" style="left:295px;top:2294px;width:126px;height:188px;"/>
+ <div id="xr_xo0" class="xr_ap" style="left:0; top:0; width:960px; height:100px; visibility:hidden; z-index:3;">
+ <a href="" onclick="return(false);" onmousedown="xr_ppir(this);">
+ </a>
+ </div>
+ <div id="xr_xd0"></div>
+</div>
+<div class="xr_xpos" style="position:absolute; left: 12px; top: 413px; width:226px; height:482px;">
+<div id="xr_nb97" class="xr_ar">
+ <div class="xr_ar xr_nb0">
+ <a href="javascript:;" onclick="return(xr_nn());">
+  <img class="xr_rn_ xr_rnsp_ xr_ap" src="index_htm_files/14126.png" alt="•	Home" title="" onmousemove="xr_mo(this,0,event)" style="left:0px;top:0px;width:226px;height:30px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14152.png" alt="•	Home" title="" onmousemove="xr_mo(this,0)" style="left:14px;top:0px;width:210px;height:30px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14152.png" alt="•	Home" title="" onmousemove="xr_mo(this,0)" style="left:14px;top:0px;width:210px;height:30px;"/>
+ </a>
+ </div>
+ <div class="xr_ar xr_nb0">
+ <a href="leitbild.htm" onclick="return(xr_nn());">
+  <img class="xr_rn_ xr_rnsp_ xr_ap" src="index_htm_files/14127.png" alt="•	Leitbild" title="" onmousemove="xr_mo(this,0,event)" style="left:0px;top:34px;width:226px;height:31px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14153.png" alt="•	Leitbild" title="" onmousemove="xr_mo(this,0)" style="left:13px;top:34px;width:211px;height:31px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14153.png" alt="•	Leitbild" title="" onmousemove="xr_mo(this,0)" style="left:13px;top:34px;width:211px;height:31px;"/>
+ </a>
+ </div>
+ <div class="xr_ar xr_nb0">
+ <a href="karin.htm" target="_self" onclick="return(xr_nn());">
+  <img class="xr_rn_ xr_rnsp_ xr_ap" src="index_htm_files/14128.png" alt="•	Karin Ehrhardt" title="" onmousemove="xr_mo(this,0,event)" style="left:0px;top:69px;width:226px;height:31px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14154.png" alt="•	Karin Ehrhardt" title="" onmousemove="xr_mo(this,0)" style="left:13px;top:69px;width:211px;height:31px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14154.png" alt="•	Karin Ehrhardt" title="" onmousemove="xr_mo(this,0)" style="left:13px;top:69px;width:211px;height:31px;"/>
+ </a>
+ </div>
+ <div class="xr_ar xr_nb0">
+ <a href="christoph.htm" target="_self" onclick="return(xr_nn());">
+  <img class="xr_rn_ xr_rnsp_ xr_ap" src="index_htm_files/14129.png" alt="•	Christoph Hofstetter" title="" onmousemove="xr_mo(this,0,event)" style="left:0px;top:104px;width:226px;height:31px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14155.png" alt="•	Christoph Hofstetter" title="" onmousemove="xr_mo(this,0)" style="left:13px;top:104px;width:211px;height:31px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14155.png" alt="•	Christoph Hofstetter" title="" onmousemove="xr_mo(this,0)" style="left:13px;top:104px;width:211px;height:31px;"/>
+ </a>
+ </div>
+ <div class="xr_ar xr_nb0">
+ <a href="javascript:;" onclick="return(xr_nn());">
+  <img class="xr_rn_ xr_rnsp_ xr_ap" src="index_htm_files/14130.png" alt="•	Team" title="" onmousemove="xr_mo(this,0,event)" style="left:0px;top:139px;width:226px;height:30px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_rs" src="index_htm_files/14156.png" alt="•	Team" title="" onmousemove="xr_mo(this,0)" style="left:13px;top:139px;width:211px;height:30px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_rs" src="index_htm_files/14156.png" alt="•	Team" title="" onmousemove="xr_mo(this,0)" style="left:13px;top:139px;width:211px;height:30px;"/>
+ </a>
+ </div>
+ <div class="xr_ar xr_nb0">
+ <a href="aktuelles.htm" onclick="return(xr_nn());">
+  <img class="xr_rn_ xr_rnsp_ xr_ap" src="index_htm_files/14131.png" alt="•	Aktuelles" title="" onmousemove="xr_mo(this,0,event)" style="left:0px;top:173px;width:226px;height:31px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14157.png" alt="•	Aktuelles" title="" onmousemove="xr_mo(this,0)" style="left:13px;top:173px;width:211px;height:31px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14157.png" alt="•	Aktuelles" title="" onmousemove="xr_mo(this,0)" style="left:13px;top:173px;width:211px;height:31px;"/>
+ </a>
+ </div>
+ <div class="xr_ar xr_nb0">
+ <a href="praevention.htm" onclick="return(xr_nn());">
+  <img class="xr_rn_ xr_rnsp_ xr_ap" src="index_htm_files/14132.png" alt="•	Prävention" title="" onmousemove="xr_mo(this,0,event)" style="left:0px;top:208px;width:226px;height:31px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14158.png" alt="•	Prävention" title="" onmousemove="xr_mo(this,0)" style="left:13px;top:208px;width:211px;height:31px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14158.png" alt="•	Prävention" title="" onmousemove="xr_mo(this,0)" style="left:13px;top:208px;width:211px;height:31px;"/>
+ </a>
+ </div>
+ <div class="xr_ar xr_nb0">
+ <a href="aktuelles-stellenangebote.htm" target="_self" onclick="return(xr_nn());">
+  <img class="xr_rn_ xr_rnsp_ xr_ap" src="index_htm_files/14133.png" alt="•	Stellenangebote" title="" onmousemove="xr_mo(this,0,event)" style="left:0px;top:243px;width:226px;height:31px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14159.png" alt="•	Stellenangebote" title="" onmousemove="xr_mo(this,0)" style="left:13px;top:243px;width:211px;height:31px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14159.png" alt="•	Stellenangebote" title="" onmousemove="xr_mo(this,0)" style="left:13px;top:243px;width:211px;height:31px;"/>
+ </a>
+ </div>
+ <div class="xr_ar xr_nb0">
+ <a href="kooperation.htm" onclick="return(xr_nn());">
+  <img class="xr_rn_ xr_rnsp_ xr_ap" src="index_htm_files/14134.png" alt="•	Kooperationspartner" title="" onmousemove="xr_mo(this,0,event)" style="left:0px;top:278px;width:226px;height:30px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14160.png" alt="•	Kooperationspartner" title="" onmousemove="xr_mo(this,0)" style="left:13px;top:278px;width:211px;height:30px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14160.png" alt="•	Kooperationspartner" title="" onmousemove="xr_mo(this,0)" style="left:13px;top:278px;width:211px;height:30px;"/>
+ </a>
+ </div>
+ <div class="xr_ar xr_nb0">
+ <a href="fortbildung.htm" onclick="return(xr_nn());">
+  <img class="xr_rn_ xr_rnsp_ xr_ap" src="index_htm_files/14135.png" alt="•	Fortbildung" title="" onmousemove="xr_mo(this,0,event)" style="left:0px;top:312px;width:226px;height:31px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14161.png" alt="•	Fortbildung" title="" onmousemove="xr_mo(this,0)" style="left:13px;top:312px;width:211px;height:31px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14161.png" alt="•	Fortbildung" title="" onmousemove="xr_mo(this,0)" style="left:13px;top:312px;width:211px;height:31px;"/>
+ </a>
+ </div>
+ <div class="xr_ar xr_nb0">
+ <a href="kontakt-anfahrt.htm" onclick="return(xr_nn());">
+  <img class="xr_rn_ xr_rnsp_ xr_ap" src="index_htm_files/14136.png" alt="•	Kontakt / Anfahrt" title="" onmousemove="xr_mo(this,0,event)" style="left:0px;top:347px;width:226px;height:31px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14162.png" alt="•	Kontakt / Anfahrt" title="" onmousemove="xr_mo(this,0)" style="left:13px;top:347px;width:211px;height:31px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14162.png" alt="•	Kontakt / Anfahrt" title="" onmousemove="xr_mo(this,0)" style="left:13px;top:347px;width:211px;height:31px;"/>
+ </a>
+ </div>
+ <div class="xr_ar xr_nb0">
+ <a href="impressum.htm" onclick="return(xr_nn());">
+  <img class="xr_rn_ xr_rnsp_ xr_ap" src="index_htm_files/14137.png" alt="•	Impressum" title="" onmousemove="xr_mo(this,0,event)" style="left:0px;top:382px;width:226px;height:31px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14163.png" alt="•	Impressum" title="" onmousemove="xr_mo(this,0)" style="left:13px;top:382px;width:211px;height:31px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14163.png" alt="•	Impressum" title="" onmousemove="xr_mo(this,0)" style="left:13px;top:382px;width:211px;height:31px;"/>
+ </a>
+ </div>
+ <div class="xr_ar xr_nb0">
+ <a href="datenschutz.htm" onclick="return(xr_nn());">
+  <img class="xr_rn_ xr_rnsp_ xr_ap" src="index_htm_files/14138.png" alt="•	Datenschutzerklärung" title="" onmousemove="xr_mo(this,0,event)" style="left:0px;top:416px;width:226px;height:31px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14164.png" alt="•	Datenschutzerklärung" title="" onmousemove="xr_mo(this,0)" style="left:13px;top:416px;width:211px;height:31px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14164.png" alt="•	Datenschutzerklärung" title="" onmousemove="xr_mo(this,0)" style="left:13px;top:416px;width:211px;height:31px;"/>
+ </a>
+ </div>
+ <div class="xr_ar xr_nb0">
+ <a href="china2019.htm" target="_self" onclick="return(xr_nn());">
+  <img class="xr_rn_ xr_rnsp_ xr_ap" src="index_htm_files/14139.png" alt="•	Archiv" title="" onmousemove="xr_mo(this,0,event)" style="left:0px;top:451px;width:226px;height:31px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14165.png" alt="•	Archiv" title="" onmousemove="xr_mo(this,0)" style="left:13px;top:451px;width:211px;height:31px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14165.png" alt="•	Archiv" title="" onmousemove="xr_mo(this,0)" style="left:13px;top:451px;width:211px;height:31px;"/>
+ </a>
+ </div>
+</div>
+</div>
+<div class="xr_xpos" style="position:absolute; left: 327px; top: 118px; width:520px; height:32px;">
+<div id="xr_nb99" class="xr_ar">
+ <div class="xr_ar xr_nb0">
+ <a href="physlo.htm" onclick="return(xr_nn());">
+  <img class="xr_rn_ xr_rnsp_ xr_ap" src="index_htm_files/14141.png" alt="•	Physiotherapie" title="" onmousemove="xr_mo(this,0,event)" style="left:0px;top:0px;width:188px;height:32px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14166.png" alt="•	Physiotherapie" title="" onmousemove="xr_mo(this,0)" style="left:15px;top:0px;width:173px;height:32px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14166.png" alt="•	Physiotherapie" title="" onmousemove="xr_mo(this,0)" style="left:15px;top:0px;width:173px;height:32px;"/>
+ </a>
+ </div>
+ <div class="xr_ar xr_nb0">
+ <a href="ergo.htm" onclick="return(xr_nn());">
+  <img class="xr_rn_ xr_rnsp_ xr_ap" src="index_htm_files/14142.png" alt="•	Ergotherapie" title="" onmousemove="xr_mo(this,0,event)" style="left:195px;top:0px;width:171px;height:32px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14167.png" alt="•	Ergotherapie" title="" onmousemove="xr_mo(this,0)" style="left:210px;top:0px;width:156px;height:32px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14167.png" alt="•	Ergotherapie" title="" onmousemove="xr_mo(this,0)" style="left:210px;top:0px;width:156px;height:32px;"/>
+ </a>
+ </div>
+ <div class="xr_ar xr_nb0">
+ <a href="logo.htm" target="_self" onclick="return(xr_nn());">
+  <img class="xr_rn_ xr_rnsp_ xr_ap" src="index_htm_files/14143.png" alt="•	Logopädie" title="" onmousemove="xr_mo(this,0,event)" style="left:373px;top:0px;width:147px;height:32px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14168.png" alt="•	Logopädie" title="" onmousemove="xr_mo(this,0)" style="left:388px;top:0px;width:132px;height:32px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14168.png" alt="•	Logopädie" title="" onmousemove="xr_mo(this,0)" style="left:388px;top:0px;width:132px;height:32px;"/>
+ </a>
+ </div>
+</div>
+</div>
+<div class="xr_xpos" style="position:absolute; left: 327px; top: 118px; width:520px; height:32px;">
+<div id="xr_nb101" class="xr_ar">
+ <div class="xr_ar xr_nb0">
+ <a href="physlo.htm" onclick="return(xr_nn());">
+  <img class="xr_rn_ xr_rnsp_ xr_ap" src="index_htm_files/14141.png" alt="•	Physiotherapie" title="" onmousemove="xr_mo(this,0,event)" style="left:0px;top:0px;width:188px;height:32px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14166.png" alt="•	Physiotherapie" title="" onmousemove="xr_mo(this,0)" style="left:15px;top:0px;width:173px;height:32px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14166.png" alt="•	Physiotherapie" title="" onmousemove="xr_mo(this,0)" style="left:15px;top:0px;width:173px;height:32px;"/>
+ </a>
+ </div>
+ <div class="xr_ar xr_nb0">
+ <a href="ergo.htm" onclick="return(xr_nn());">
+  <img class="xr_rn_ xr_rnsp_ xr_ap" src="index_htm_files/14142.png" alt="•	Ergotherapie" title="" onmousemove="xr_mo(this,0,event)" style="left:195px;top:0px;width:171px;height:32px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14167.png" alt="•	Ergotherapie" title="" onmousemove="xr_mo(this,0)" style="left:210px;top:0px;width:156px;height:32px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14167.png" alt="•	Ergotherapie" title="" onmousemove="xr_mo(this,0)" style="left:210px;top:0px;width:156px;height:32px;"/>
+ </a>
+ </div>
+ <div class="xr_ar xr_nb0">
+ <a href="logo.htm" target="_self" onclick="return(xr_nn());">
+  <img class="xr_rn_ xr_rnsp_ xr_ap" src="index_htm_files/14143.png" alt="•	Logopädie" title="" onmousemove="xr_mo(this,0,event)" style="left:373px;top:0px;width:147px;height:32px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14168.png" alt="•	Logopädie" title="" onmousemove="xr_mo(this,0)" style="left:388px;top:0px;width:132px;height:32px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14168.png" alt="•	Logopädie" title="" onmousemove="xr_mo(this,0)" style="left:388px;top:0px;width:132px;height:32px;"/>
+ </a>
+ </div>
+</div>
+</div>
+<div class="xr_xpos" style="position:absolute; left: 12px; top: 413px; width:226px; height:482px;">
+<div id="xr_nb103" class="xr_ar">
+ <div class="xr_ar xr_nb0">
+ <a href="index.htm" onclick="return(xr_nn());">
+  <img class="xr_rn_ xr_rnsp_ xr_ap" src="index_htm_files/14126.png" alt="•	Home" title="" onmousemove="xr_mo(this,0,event)" style="left:0px;top:0px;width:226px;height:30px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14152.png" alt="•	Home" title="" onmousemove="xr_mo(this,0)" style="left:14px;top:0px;width:210px;height:30px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14152.png" alt="•	Home" title="" onmousemove="xr_mo(this,0)" style="left:14px;top:0px;width:210px;height:30px;"/>
+ </a>
+ </div>
+ <div class="xr_ar xr_nb0">
+ <a href="leitbild.htm" onclick="return(xr_nn());">
+  <img class="xr_rn_ xr_rnsp_ xr_ap" src="index_htm_files/14127.png" alt="•	Leitbild" title="" onmousemove="xr_mo(this,0,event)" style="left:0px;top:34px;width:226px;height:31px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14153.png" alt="•	Leitbild" title="" onmousemove="xr_mo(this,0)" style="left:13px;top:34px;width:211px;height:31px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14153.png" alt="•	Leitbild" title="" onmousemove="xr_mo(this,0)" style="left:13px;top:34px;width:211px;height:31px;"/>
+ </a>
+ </div>
+ <div class="xr_ar xr_nb0">
+ <a href="karin.htm" target="_self" onclick="return(xr_nn());">
+  <img class="xr_rn_ xr_rnsp_ xr_ap" src="index_htm_files/14128.png" alt="•	Karin Ehrhardt" title="" onmousemove="xr_mo(this,0,event)" style="left:0px;top:69px;width:226px;height:31px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14154.png" alt="•	Karin Ehrhardt" title="" onmousemove="xr_mo(this,0)" style="left:13px;top:69px;width:211px;height:31px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14154.png" alt="•	Karin Ehrhardt" title="" onmousemove="xr_mo(this,0)" style="left:13px;top:69px;width:211px;height:31px;"/>
+ </a>
+ </div>
+ <div class="xr_ar xr_nb0">
+ <a href="christoph.htm" target="_self" onclick="return(xr_nn());">
+  <img class="xr_rn_ xr_rnsp_ xr_ap" src="index_htm_files/14129.png" alt="•	Christoph Hofstetter" title="" onmousemove="xr_mo(this,0,event)" style="left:0px;top:104px;width:226px;height:31px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14155.png" alt="•	Christoph Hofstetter" title="" onmousemove="xr_mo(this,0)" style="left:13px;top:104px;width:211px;height:31px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14155.png" alt="•	Christoph Hofstetter" title="" onmousemove="xr_mo(this,0)" style="left:13px;top:104px;width:211px;height:31px;"/>
+ </a>
+ </div>
+ <div class="xr_ar xr_nb0">
+ <a href="javascript:;" onclick="return(xr_nn());">
+  <img class="xr_rn_ xr_rnsp_ xr_ap" src="index_htm_files/14130.png" alt="•	Team" title="" onmousemove="xr_mo(this,0,event)" style="left:0px;top:139px;width:226px;height:30px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_rs" src="index_htm_files/14156.png" alt="•	Team" title="" onmousemove="xr_mo(this,0)" style="left:13px;top:139px;width:211px;height:30px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_rs" src="index_htm_files/14156.png" alt="•	Team" title="" onmousemove="xr_mo(this,0)" style="left:13px;top:139px;width:211px;height:30px;"/>
+ </a>
+ </div>
+ <div class="xr_ar xr_nb0">
+ <a href="aktuelles.htm" onclick="return(xr_nn());">
+  <img class="xr_rn_ xr_rnsp_ xr_ap" src="index_htm_files/14131.png" alt="•	Aktuelles" title="" onmousemove="xr_mo(this,0,event)" style="left:0px;top:173px;width:226px;height:31px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14157.png" alt="•	Aktuelles" title="" onmousemove="xr_mo(this,0)" style="left:13px;top:173px;width:211px;height:31px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14157.png" alt="•	Aktuelles" title="" onmousemove="xr_mo(this,0)" style="left:13px;top:173px;width:211px;height:31px;"/>
+ </a>
+ </div>
+ <div class="xr_ar xr_nb0">
+ <a href="praevention.htm" onclick="return(xr_nn());">
+  <img class="xr_rn_ xr_rnsp_ xr_ap" src="index_htm_files/14132.png" alt="•	Prävention" title="" onmousemove="xr_mo(this,0,event)" style="left:0px;top:208px;width:226px;height:31px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14158.png" alt="•	Prävention" title="" onmousemove="xr_mo(this,0)" style="left:13px;top:208px;width:211px;height:31px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14158.png" alt="•	Prävention" title="" onmousemove="xr_mo(this,0)" style="left:13px;top:208px;width:211px;height:31px;"/>
+ </a>
+ </div>
+ <div class="xr_ar xr_nb0">
+ <a href="aktuelles-stellenangebote.htm" target="_self" onclick="return(xr_nn());">
+  <img class="xr_rn_ xr_rnsp_ xr_ap" src="index_htm_files/14133.png" alt="•	Stellenangebote" title="" onmousemove="xr_mo(this,0,event)" style="left:0px;top:243px;width:226px;height:31px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14159.png" alt="•	Stellenangebote" title="" onmousemove="xr_mo(this,0)" style="left:13px;top:243px;width:211px;height:31px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14159.png" alt="•	Stellenangebote" title="" onmousemove="xr_mo(this,0)" style="left:13px;top:243px;width:211px;height:31px;"/>
+ </a>
+ </div>
+ <div class="xr_ar xr_nb0">
+ <a href="kooperation.htm" onclick="return(xr_nn());">
+  <img class="xr_rn_ xr_rnsp_ xr_ap" src="index_htm_files/14134.png" alt="•	Kooperationspartner" title="" onmousemove="xr_mo(this,0,event)" style="left:0px;top:278px;width:226px;height:30px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14160.png" alt="•	Kooperationspartner" title="" onmousemove="xr_mo(this,0)" style="left:13px;top:278px;width:211px;height:30px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14160.png" alt="•	Kooperationspartner" title="" onmousemove="xr_mo(this,0)" style="left:13px;top:278px;width:211px;height:30px;"/>
+ </a>
+ </div>
+ <div class="xr_ar xr_nb0">
+ <a href="fortbildung.htm" onclick="return(xr_nn());">
+  <img class="xr_rn_ xr_rnsp_ xr_ap" src="index_htm_files/14135.png" alt="•	Fortbildung" title="" onmousemove="xr_mo(this,0,event)" style="left:0px;top:312px;width:226px;height:31px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14161.png" alt="•	Fortbildung" title="" onmousemove="xr_mo(this,0)" style="left:13px;top:312px;width:211px;height:31px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14161.png" alt="•	Fortbildung" title="" onmousemove="xr_mo(this,0)" style="left:13px;top:312px;width:211px;height:31px;"/>
+ </a>
+ </div>
+ <div class="xr_ar xr_nb0">
+ <a href="kontakt-anfahrt.htm" onclick="return(xr_nn());">
+  <img class="xr_rn_ xr_rnsp_ xr_ap" src="index_htm_files/14136.png" alt="•	Kontakt / Anfahrt" title="" onmousemove="xr_mo(this,0,event)" style="left:0px;top:347px;width:226px;height:31px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14162.png" alt="•	Kontakt / Anfahrt" title="" onmousemove="xr_mo(this,0)" style="left:13px;top:347px;width:211px;height:31px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14162.png" alt="•	Kontakt / Anfahrt" title="" onmousemove="xr_mo(this,0)" style="left:13px;top:347px;width:211px;height:31px;"/>
+ </a>
+ </div>
+ <div class="xr_ar xr_nb0">
+ <a href="impressum.htm" onclick="return(xr_nn());">
+  <img class="xr_rn_ xr_rnsp_ xr_ap" src="index_htm_files/14137.png" alt="•	Impressum" title="" onmousemove="xr_mo(this,0,event)" style="left:0px;top:382px;width:226px;height:31px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14163.png" alt="•	Impressum" title="" onmousemove="xr_mo(this,0)" style="left:13px;top:382px;width:211px;height:31px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14163.png" alt="•	Impressum" title="" onmousemove="xr_mo(this,0)" style="left:13px;top:382px;width:211px;height:31px;"/>
+ </a>
+ </div>
+ <div class="xr_ar xr_nb0">
+ <a href="datenschutz.htm" onclick="return(xr_nn());">
+  <img class="xr_rn_ xr_rnsp_ xr_ap" src="index_htm_files/14138.png" alt="•	Datenschutzerklärung" title="" onmousemove="xr_mo(this,0,event)" style="left:0px;top:416px;width:226px;height:31px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14164.png" alt="•	Datenschutzerklärung" title="" onmousemove="xr_mo(this,0)" style="left:13px;top:416px;width:211px;height:31px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14164.png" alt="•	Datenschutzerklärung" title="" onmousemove="xr_mo(this,0)" style="left:13px;top:416px;width:211px;height:31px;"/>
+ </a>
+ </div>
+ <div class="xr_ar xr_nb0">
+ <a href="china2019.htm" target="_self" onclick="return(xr_nn());">
+  <img class="xr_rn_ xr_rnsp_ xr_ap" src="index_htm_files/14139.png" alt="•	Archiv" title="" onmousemove="xr_mo(this,0,event)" style="left:0px;top:451px;width:226px;height:31px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14165.png" alt="•	Archiv" title="" onmousemove="xr_mo(this,0)" style="left:13px;top:451px;width:211px;height:31px;"/>
+  <img class="xr_rn_ xr_rnsp_ xr_ap xr_ro xr_ro0 xr_tt3" src="index_htm_files/14165.png" alt="•	Archiv" title="" onmousemove="xr_mo(this,0)" style="left:13px;top:451px;width:211px;height:31px;"/>
+ </a>
+ </div>
+</div>
+</div>
+</div>
+</div>
+<!--[if lt IE 7]><script src="index_htm_files/png.js"></script><![endif]-->
+<!--[if IE]><script>xr_aeh()</script><![endif]--><!--[if !IE]>--><script>xr_htm();repMobFonts();window.addEventListener('load', xr_aeh, false);</script><!--<![endif]-->
 </body>
 </html>
